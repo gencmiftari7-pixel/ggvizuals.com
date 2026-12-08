@@ -1,0 +1,6 @@
+# Cloudflare Pages redirects
+# https://developers.cloudflare.com/pages/configuration/redirects/
+# Format: /from  /to  [status]
+
+/home  /  301
+/index.html  /  301
